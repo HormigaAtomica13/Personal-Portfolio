@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio · UX design and research</title>
+<meta name="search" content="A personal portfolio website for a UX designer and researcher with a PhD in wearable health technology. Visitors browse featured case studies, research publications, other creative work and an about section, then find contact links. Deep teal header band with a coral-accented motion-trace illustration over a warm light page.">
+<meta name="description" content="UX designer and researcher. I design health technology with the people who use it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i><span class="todo">Samantha Orozco Carvallo</span></a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="#work">Research &amp; design</a></li>
+        <li><a href="#artist">Art &amp; film</a></li>
+        <li><a href="#athlete">Running</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>I design health tech with the people who use it.</h1>
+        <p class="role">UX Designer · Researcher · PhD in wearable health technology</p>
+        <ul>
+          <li>I turn complex health and technology problems into experiences people understand and use.</li>
+          <li>I work close to patients, clinicians and teams, from research to concept, prototype and validation.</li>
+          <li>I also make stop-motion films</li>
+          <li>And I am an athlete. Movement isn't only an interest, it's a big part of who I am.</li>
+        </ul>
+        <div class="btns">
+          <a class="btn solid" href="#work">See my work</a>
+        </div>
+      </div>
+      <div class="fig" aria-hidden="true">
+        <svg id="traces" viewBox="0 0 640 480"></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="band design" id="work">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="role-tag">The researcher</span>
+          <h2>Design projects</h2>
+          <p>Four projects in health technology, each from observations or conversations with people to a final product.</p>
+        </div>
+      </div>
+      <div class="cards">
+        <a class="card" href="wearable.html">
+          <img src="images/Huppla.png" alt="Cover arm activity tracker">
+          <div class="body">
+            <span class="tags">Product design · Behavior change · Research</span>
+            <h3>Huppla: an arm activity tracker for stroke rehabilitation</h3>
+            <p>Making arm movement visible for stroke survivors.</p>
+            <span class="more">Read more →</span>
+          </div>
+        </a>
+        <a class="card" href="exergame.html">
+          <img src="images/Reef.png" alt="Cover exergame">
+          <div class="body">
+            <span class="tags">Healthcare · Research · Game design</span>
+            <h3>Reef: a trunk stability exergame</h3>
+            <p>Designing an exergame with patients and therapists.</p>
+            <span class="more">Read more →</span>
+          </div>
+        </a>
+
+        <a class="card" href="workshop.html">
+          <img src="images/ARnerve.png" alt="Cover AR project">
+          <div class="body">
+            <span class="tags">Augmented reality· User testing · Medical imaging</span>
+            <h3>AR nerve visualization</h3>
+            <p>Projecting pudendal nerve anatomy for surgeons with Microsoft HoloLens.</p>
+            <span class="more">Read more →</span>
+          </div>
+        </a>
+
+        <a class="card" href="Radiation.html">
+         <img src="images/Radiation.png" alt="Cover radiation project">
+          <div class="body">
+            <span class="tags">Radiation protection · Healthcare · Medical imaging</span>
+            <h3>Radiation Shielding Design</h3>
+            <p>Designing shields to reduce clinical staff exposure around PET imaging procedures.</p>
+            <span class="more">Read more →</span>
+          </div>
+        </a>
+
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band artist" id="artist">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="role-tag">The artist</span>
+          <h2>Filmmaking and Stopmotion animation</h2>
+          <p>Telling stories is another way to impact people's lives.</p>
+        </div>
+      </div>
+      <div class="cards one">
+        <a class="card wide" href="film.html">
+          <div class="art" style="background:#FFF1D6">
+           <img src="images/Poster.jpg" alt="Cover radiation project">
+          </div>
+          <div class="body">
+            <span class="tags">Film · Stop-motion · Direction</span>
+            <h3><span class="todo">Esmeralda (2021)</span>: Direction and script</h3>
+            <p>It's 1980 in a city in northern Mexico. A peculiar-looking man visits a bridal shop every day. Not to buy but to visit his beloved: a mannequin whose eyes awakened in him a memory of tragic love. Little by little, we will enter this world where reality depends on which side the window is viewed from.</p>
+            <span class="more">Read more →</span>
+          </div>
+        </a>
+      </div>
+      <div class="tiles" id="cats"></div>
+      <div class="catpanel" id="catpanel" hidden>
+        <div class="head">
+          <div><h3 id="cat-title"></h3><p id="cat-intro"></p></div>
+          <button class="lb-x" type="button" id="cat-close" aria-label="Close">✕</button>
+        </div>
+        <div class="works" id="works"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band run" id="athlete">
+    <div class="wrap run-grid">
+      <img src="images/Run.jpeg" alt="Cover radiation project">
+      <div>
+        <span class="role-tag">The athlete</span>
+        <h2>On the track: 400 m and 800 m</h2>
+        <p style="margin-top:18px">I'm a middle-distance runner, and the track is a big part of who I am. The 400 and 800 metres are all about pacing, timing and knowing your body to the split second. That's also why I care so much about movement data: I know from my own training what it means to measure progress and stay motivated, and I bring that into every health product I design.</p>
+        <p><span class="todo">One or two lines that are yours: since when you run, your club or team, a race that meant a lot to you.</span></p>
+        <a class="btn ghost" href="https://strava.app.link/TzdS7T5uL8b" target="_blank" rel="noopener">Follow my runs ↗</a>
+      </div>
+    </div>
+  </section>
+ 
+    
+<section class="band"> 
+  <div class="wrap"> 
+    <div class="head"><h2>I've worked with</h2></div>   
+      <ul class="logos">    
+        <li><img src="images/Erasmus.png" alt="Erasmus MC"></li>    
+        <li><img src="images/Delft.png" alt="TU Delft"></li>   
+        <li><img src="images/radboud.png" alt="Radboud umc"></li>    
+        <li><img src="images/Twente.png" alt="University of Twente"></li>    
+        <li><img src="images/rijn.png" alt="Rijndam Rehabilitation Center"></li>     
+        <li><img src="images/Roes.png" alt="Roessingh Rehabilitation Center"></li>   
+        <li><img src="images/cima.png" alt="Hospital CIMA"></li> 
+        <li><img src="images/ge.png" alt="GE Healthcare"></li> 
+      </ul>
+    </div>
+</section>
+
+  
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <h2>Let's talk.</h2>
+      <p>I'm looking for a role where research and design meet real people's lives.</p>
+      <div class="btns">
+        <a class="btn solid" href="mailto:sam.orozco108@gmail.com">Email</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/sam-orozco-carvallo/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> <span class="todo">Samantha Orozco Carvallo</span> · <span class="todo">The Netherlands</span> · <span class="todo">México</span> </span>
+    <span>Built with plain HTML, hosted on GitHub Pages</span>
+  </div>
+</footer>
+
+<script src="gallery.js"></script>
+<script>
+{
+  // Other work: category tiles; click one to see all its pieces (pictures and links are listed in gallery.js)
+  const G = window.GALLERY || {};
+  const cats = document.getElementById('cats');
+  const panel = document.getElementById('catpanel');
+  const grid = document.getElementById('works');
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+  const isLink = l => /^https?:\/\//.test(l || '');
+  let open = null;
+  function piece(it) {
+    const fig = el('figure', 'work');
+    const box = el(isLink(it.link) ? 'a' : 'div', 'pic');
+    if (isLink(it.link)) { box.href = it.link; box.target = '_blank'; box.rel = 'noopener'; box.setAttribute('aria-label', 'Watch ' + (it.title || 'video')); }
+    if (it.img) { const img = el('img'); img.src = it.img; img.alt = it.title || ''; img.loading = 'lazy'; box.append(img); }
+    else box.append(el('span', 'empty', it.link ? '' : 'Picture'));
+    if (it.link) box.append(el('span', 'play', '▶'));
+    fig.append(box);
+    const cap = el('figcaption');
+    cap.append(el('b', '', it.title || ''));
+    if (it.text) cap.append(el('span', 'cat', it.text));
+    fig.append(cap);
+    return fig;
+  }
+  function show(key, btn) {
+    cats.querySelectorAll('.tile').forEach(t => t.setAttribute('aria-expanded', t === btn && open !== key));
+    if (open === key) { panel.hidden = true; open = null; return; }
+    const g = G[key]; open = key;
+    document.getElementById('cat-title').textContent = g.title;
+    document.getElementById('cat-intro').textContent = g.intro || '';
+    grid.dataset.cat = key;
+    grid.replaceChildren(...g.items.map(piece));
+    panel.hidden = false;
+    panel.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+  }
+  cats.replaceChildren(...Object.entries(G).map(([key, g]) => {
+    const t = el('button', 'tile'); t.type = 'button'; t.setAttribute('aria-expanded', 'false'); t.setAttribute('aria-controls', 'catpanel');
+    const first = g.items.find(i => i.img);
+    if (first) { const img = el('img', 'cover'); img.src = first.img; img.alt = ''; t.append(img); }
+    else t.append(el('span', 'slot', g.title));
+    t.append(el('h3', '', g.title));
+    if (g.intro) t.append(el('p', '', g.intro));
+    t.append(el('span', 'open', 'See all ' + g.items.length + ' →'));
+    t.addEventListener('click', () => show(key, t));
+    return t;
+  }));
+  document.getElementById('cat-close').addEventListener('click', () => { panel.hidden = true; open = null; cats.querySelectorAll('.tile').forEach(t => t.setAttribute('aria-expanded', 'false')); });
+}
+{
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const svg = document.getElementById('traces');
+  const ns = 'http://www.w3.org/2000/svg';
+  const W = 640, H = 480;
+  const sets = [
+    {amp:1.00, ph:0.30, dx:30, c:'#9FD9D2', w:2.2, o:.9, s:1},
+    {amp:0.82, ph:0.62, dx:22, c:'#5FB8AE', w:1.8, o:.8, s:2},
+    {amp:0.64, ph:0.95, dx:16, c:'#F2F7F6', w:1.4, o:.55, s:3}
+  ];
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let first;
+  sets.forEach((k, j) => {
+    let d = '';
+    for (let i = 0; i <= 360; i++) {
+      const t = i / 360 * Math.PI * 2;
+      const x = W/2 + k.amp*0.46*W*Math.sin(3*t + k.ph) + k.dx*Math.sin(t/2);
+      const y = H/2 + k.amp*0.44*H*Math.sin(2*t) + 9*Math.sin(7*t + k.s) + 4*Math.sin(13*t + k.s*2);
+      d += (i ? 'L' : 'M') + x.toFixed(1) + ',' + y.toFixed(1);
+      if (j === 0 && i === 0) first = [x, y];
+    }
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', d); p.setAttribute('class', 'trace');
+    p.setAttribute('stroke', k.c); p.setAttribute('stroke-width', k.w); p.setAttribute('opacity', k.o);
+    svg.appendChild(p);
+    if (!still) {
+      const L = p.getTotalLength();
+      p.style.strokeDasharray = L; p.style.strokeDashoffset = L;
+      p.animate([{strokeDashoffset: L}, {strokeDashoffset: 0}], {duration: 2600 + j*500, delay: j*250, easing: 'ease-out', fill: 'forwards'});
+    }
+  });
+  // sensor dots along the outer loop
+  const outer = svg.querySelector('path');
+  const L = outer.getTotalLength();
+  for (let i = 1; i < 9; i++) {
+    const pt = outer.getPointAtLength(L * i / 9);
+    const c = document.createElementNS(ns, 'circle');
+    c.setAttribute('cx', pt.x); c.setAttribute('cy', pt.y); c.setAttribute('r', 3.5); c.setAttribute('fill', '#F2F7F6');
+    svg.appendChild(c);
+  }
+  // the wrist band: where the movement starts
+  const g = document.createElementNS(ns, 'g');
+  g.innerHTML = '<circle r="22" fill="#FF7A59" opacity=".25"/><circle r="12" fill="#FF7A59"/>';
+  g.setAttribute('transform', 'translate(' + first[0].toFixed(1) + ',' + first[1].toFixed(1) + ')');
+  svg.appendChild(g);
+}
+</script>
+</body>
+</html>
