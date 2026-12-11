@@ -19,7 +19,7 @@ window.GALLERY = {
     intro: "Stop-motion and short films I animated,scripted, directed and edited.",
     items: [
       { img: "images/Rojo.png", title: "Ojala sólo fuera un sueño", text: "2021 · Short film", link: "https://www.youtube.com/watch?v=ZxnDwT7UDhA" },
-      { img: "images/Barba.png", title: "Cuarentena", text: "2020 · Short film", link: "https://youtu.be/KDVInbRXQ8w" },
+      { img: "images/Barba.png", title: "Cuarentena", text: "2020 · Short film", link: "https://youtu.be/W_I2qDEvgvs?si=PSqF18BmVD55b-Sh" },
       { img: "images/NotYet.png", title: "Not Yet", text: "2018 · Short film", link: "https://www.facebook.com/reel/448867572254173" },
       { img: "images/Rio.png", title: "Rio Azul", text: "2018 · Advertisement", link: "https://youtu.be/yOkUzW1PKOU" },
       { img: "images/Cancer.png", title: "Cancer de piel", text: "2018 · Skin cancer campaign", link: "https://youtu.be/7k4KRVT_kmE" },
